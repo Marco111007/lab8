@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcola la somma dei quadrati</title>
+</head>
+<body>
+
+<h2>Somma dei quadrati dei numeri successivi</h2>
+
+<script>
+    // Input
+    let N = parseInt(prompt("Inserisci il primo numero: "));
+    let K = parseInt(prompt("Inserisci il secondo numero: "));
+
+    let somma = 0;
+
+    // Calcolo della somma dei quadrati dei K numeri successivi a N
+    for (let i = 1; i <= K; i++) {
+        let numero = N + i;
+        somma += numero * numero;
+    }
+
+    // Output
+    alert("La somma dei quadrati è: " + somma);
+</script>
+
+</body>
+</html>

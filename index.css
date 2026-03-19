@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcola il saldo dell'imposta</title>
+</head>
+<body>
+
+<h2></h2>
+
+<script>
+    // Lettura input dall'utente
+    let saldo = parseFloat(prompt("Calcolo il saldo dell'imposta: "));
+
+    if (saldo < 0) {
+        // Caso saldo negativo
+        alert("Non devi pagare nulla.");
+    } else {
+        if (saldo < 50) {
+            // Caso saldo inferiore a 50 euro
+            alert("Non devi pagare nulla.");
+        } else {
+            // Caso saldo >= 50 euro
+            let acconto = saldo * 0.98;
+            alert("Devi versare un acconto di: " + acconto.toFixed(2) + " euro.");
+        }
+    }
+</script>
+
+</body>
+</html>
